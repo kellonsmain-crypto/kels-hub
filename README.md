@@ -6,7 +6,7 @@ Mods for the games you play alone. Free, no account, and it keeps itself up to d
 
 [![Kels Hub](defilade.webp)](https://kellonsmain-crypto.github.io/kels-hub/)
 
-Ready-made mods for Ready or Not, DEFILADE, Ground Branch and Dinkum. For other games there's a universal mod and a tool to make your own.
+Ready-made mods for Descenders, Ready or Not, DEFILADE, Ground Branch and Dinkum. For other games there's a universal mod and a tool to make your own.
 
 Something doesn't work? [Tell me about it](https://github.com/kellonsmain-crypto/kels-hub/issues).
 
